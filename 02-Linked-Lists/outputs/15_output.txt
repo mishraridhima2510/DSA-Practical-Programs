@@ -1,0 +1,9 @@
+Program: Merge Two Sorted Linked Lists
+Sample input:
+3
+1 4 7
+3
+2 3 8
+
+Actual program output:
+Count of first sorted list: Count of second sorted list: Merged sorted list: 1 -> 2 -> 3 -> 4 -> 7 -> 8 -> NULL

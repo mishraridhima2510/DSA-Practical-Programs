@@ -1,0 +1,9 @@
+Program: Create and Display a Singly Linked List
+Sample input:
+3
+10
+20
+30
+
+Actual program output:
+Enter number of nodes: Enter value: Enter value: Enter value: Linked list: 10 -> 20 -> 30 -> NULL

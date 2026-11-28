@@ -1,0 +1,8 @@
+Program: Insert at Beginning
+Sample input:
+3
+10 20 30
+5
+
+Actual program output:
+Enter number of existing nodes: Enter value to insert at beginning: Updated list: 5 -> 30 -> 20 -> 10 -> NULL

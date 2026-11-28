@@ -1,0 +1,8 @@
+Program: Delete from a Given Position
+Sample input:
+4
+10 20 30 40
+3
+
+Actual program output:
+Enter number of nodes: Enter position to delete (1-based): After deletion: 10 -> 20 -> 40 -> NULL

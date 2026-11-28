@@ -1,0 +1,7 @@
+Program: Find the Middle Node
+Sample input:
+5
+10 20 30 40 50
+
+Actual program output:
+Enter number of nodes: Middle element = 30

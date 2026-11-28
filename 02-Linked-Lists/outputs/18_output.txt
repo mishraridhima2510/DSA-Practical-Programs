@@ -1,0 +1,25 @@
+Program: Doubly Linked List Operations (Menu Driven)
+Sample input:
+1
+10
+2
+20
+6
+5
+20
+0
+
+Actual program output:
+
+1.Insert beginning 2.Insert end 3.Delete beginning 4.Delete end 5.Search 6.Display 0.Exit
+Choice: Value: 
+1.Insert beginning 2.Insert end 3.Delete beginning 4.Delete end 5.Search 6.Display 0.Exit
+Choice: Value: 
+1.Insert beginning 2.Insert end 3.Delete beginning 4.Delete end 5.Search 6.Display 0.Exit
+Choice: 10 <-> 20 <-> NULL
+
+1.Insert beginning 2.Insert end 3.Delete beginning 4.Delete end 5.Search 6.Display 0.Exit
+Choice: Search value: Found
+
+1.Insert beginning 2.Insert end 3.Delete beginning 4.Delete end 5.Search 6.Display 0.Exit
+Choice: 

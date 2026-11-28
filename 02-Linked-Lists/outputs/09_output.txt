@@ -1,0 +1,7 @@
+Program: Count Nodes
+Sample input:
+4
+5 10 15 20
+
+Actual program output:
+Enter number of nodes: Total nodes = 4

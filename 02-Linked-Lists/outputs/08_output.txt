@@ -1,0 +1,8 @@
+Program: Search an Element
+Sample input:
+4
+10 20 30 40
+30
+
+Actual program output:
+Enter number of nodes: Enter element to search: Element found at position 3

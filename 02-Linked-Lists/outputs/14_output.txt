@@ -1,0 +1,9 @@
+Program: Merge Two Linked Lists
+Sample input:
+3
+1 2 3
+2
+4 5
+
+Actual program output:
+Enter count of first list: Enter count of second list: Merged list: 1 -> 2 -> 3 -> 4 -> 5 -> NULL

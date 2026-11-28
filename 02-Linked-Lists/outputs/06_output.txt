@@ -1,0 +1,7 @@
+Program: Delete from End
+Sample input:
+3
+10 20 30
+
+Actual program output:
+Enter number of nodes: After deletion: 10 -> 20 -> NULL

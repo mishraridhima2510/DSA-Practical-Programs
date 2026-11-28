@@ -1,0 +1,7 @@
+Program: Reverse a Linked List
+Sample input:
+4
+10 20 30 40
+
+Actual program output:
+Enter number of nodes: Reversed list: 40 -> 30 -> 20 -> 10 -> NULL

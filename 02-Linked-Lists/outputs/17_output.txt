@@ -1,0 +1,8 @@
+Program: Detect a Loop
+Sample input:
+4
+10 20 30 40
+1
+
+Actual program output:
+Enter number of nodes: Create a loop? (1=yes, 0=no): Loop detected

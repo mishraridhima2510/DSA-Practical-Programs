@@ -1,0 +1,8 @@
+Program: Find Maximum and Minimum
+Sample input:
+5
+12 4 35 -2 18
+
+Actual program output:
+Enter number of nodes: Maximum = 35
+Minimum = -2

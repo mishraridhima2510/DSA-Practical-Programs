@@ -1,0 +1,8 @@
+Program: Insert at a Given Position
+Sample input:
+3
+10 20 30
+15 2
+
+Actual program output:
+Enter number of nodes: Enter value and position (1-based): Updated list: 10 -> 15 -> 20 -> 30 -> NULL

@@ -1,0 +1,7 @@
+Program: Sort a Linked List
+Sample input:
+5
+30 10 50 20 40
+
+Actual program output:
+Enter number of nodes: Sorted list: 10 -> 20 -> 30 -> 40 -> 50 -> NULL
