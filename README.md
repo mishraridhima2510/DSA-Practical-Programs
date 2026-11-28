@@ -1,35 +1,70 @@
 # DSA Practical Programs in C
 
-A practical collection of Data Structures and Algorithms lab programs written in C.
+A structured collection of Data Structures and Algorithms practical programs implemented in C, with sample inputs and outputs.
+
+## Repository Overview
+
+This repository contains practical implementations of fundamental data structures and algorithms for academic learning and lab examination preparation.
 
 ## Repository Structure
 
-- `01-Arrays/` — 30 array programs in C
-- `01-Arrays/outputs/` — sample input and output text files for each program
+| Folder | Description | Programs |
+|---|---|---:|
+| `01-Arrays/` | Array operations and algorithms | 30 |
+| `02-Linked-Lists/` | Singly, doubly and circular linked list operations | 20 |
+
+## Topics Covered
+
+### 01. Arrays
+- Array traversal and basic operations
+- Searching and sorting
+- Insertion and deletion
+- Merging, union and intersection
+- Rotation and other array problems
+
+### 02. Linked Lists
+- Singly linked list operations
+- Insertion and deletion
+- Searching and reversing
+- Sorting and duplicate removal
+- Doubly and circular linked lists
+- Polynomial addition
+
+## Sample Outputs
+
+Each practical folder contains an `outputs/` directory with sample input and text output files.
 
 ## How to Compile and Run
 
-Open a terminal in the `01-Arrays` directory and compile a program:
+Compile a C program using GCC:
 
 ```bash
-gcc 01_read_n_integers_into_an_array_and_display_all_elements.c -o program
-./program
+gcc filename.c -o program
 ```
 
-On Windows (MinGW):
+Run on Windows:
 
 ```bash
-gcc 01_read_n_integers_into_an_array_and_display_all_elements.c -o program.exe
 program.exe
 ```
 
-Each program is independent. The output text files contain sample runs.
+Run on Linux or macOS:
 
-## Notes
+```bash
+./program
+```
 
-- Most programs support up to 100 elements.
-- User-facing positions are 1-based; C array indexes are 0-based.
-- Binary Search requires ascending sorted input.
-- The second-largest/smallest programs use distinct values.
-- The missing-number program assumes one missing value from `1` through `n`.
-- The difference program calculates absolute differences between distinct positions.
+## Language and Tools
+
+- **Language:** C
+- **Compiler:** GCC
+- **Version Control:** Git and GitHub
+
+## Purpose
+
+Created for academic Data Structures and Algorithms laboratory practice and learning.
+
+---
+
+**Author:** Ridhima Mishra  
+**Course:** B.Tech – Computer Science and Engineering
