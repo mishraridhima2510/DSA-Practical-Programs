@@ -1,12 +1,44 @@
 # Linked List Practicals in C
 
-20 C programs covering singly, doubly and circular linked lists, along with polynomial addition.
+A collection of 20 Data Structures and Algorithms practical programs implemented in C, covering singly, doubly and circular linked lists.
 
-- Programs 1–7: basic creation, insertion and deletion
-- Programs 8–14: search, count, min/max, reverse, sort, duplicates and merge
-- Programs 15–17: sorted merge, middle node and cycle detection
-- Programs 18–19: doubly and circular linked-list menu operations
-- Program 20: polynomial addition using linked lists
+## Overview
 
-Compile: `gcc filename.c -o program` (Windows GCC/MinGW: `gcc filename.c -o program.exe`).
-Sample input and actual text output for each program are in `outputs/`. Positions are 1-based. For sorted merge and polynomial addition, enter terms in descending order of exponent/value as appropriate.
+These programs demonstrate fundamental linked list operations, including creation, insertion, deletion, searching, sorting and advanced applications.
+
+## Programs Covered
+
+| S. No. | Practical |
+|---:|---|
+| 01 | Create and Display a Singly Linked List |
+| 02 | Insert at Beginning |
+| 03 | Insert at End |
+| 04 | Insert at a Given Position |
+| 05 | Delete from Beginning |
+| 06 | Delete from End |
+| 07 | Delete from a Given Position |
+| 08 | Search an Element |
+| 09 | Count Nodes |
+| 10 | Find Maximum and Minimum |
+| 11 | Reverse a Linked List |
+| 12 | Sort a Linked List |
+| 13 | Remove Duplicate Nodes |
+| 14 | Merge Two Linked Lists |
+| 15 | Merge Two Sorted Linked Lists |
+| 16 | Find the Middle Node |
+| 17 | Detect a Loop |
+| 18 | Doubly Linked List Operations |
+| 19 | Circular Linked List Operations |
+| 20 | Polynomial Addition Using Linked Lists |
+
+## Repository Structure
+
+- `*.c` — C source code files
+- `outputs/` — Sample input and text output files
+
+## How to Compile and Run
+
+Compile using GCC:
+
+```bash
+gcc filename.c -o program
