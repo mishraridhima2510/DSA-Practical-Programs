@@ -1,0 +1,10 @@
+Experiment 18: Delete an element from a specified position
+
+Sample Input:
+5
+10 20 30 40 50
+3
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Enter position to delete (1 to 5): Array after deletion: 10 20 40 50 

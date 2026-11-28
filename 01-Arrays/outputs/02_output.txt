@@ -1,0 +1,10 @@
+Experiment 02: Find the sum and average of array elements
+
+Sample Input:
+5
+10 20 30 40 50
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Sum = 150
+Average = 30.00

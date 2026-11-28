@@ -1,0 +1,12 @@
+Experiment 20: Find common elements between two arrays
+
+Sample Input:
+5
+1 2 3 4 5
+4
+3 5 7 1
+
+Sample Output:
+Enter size of first array: Enter size of second array: Enter first array:
+Enter second array:
+Common elements: 3 

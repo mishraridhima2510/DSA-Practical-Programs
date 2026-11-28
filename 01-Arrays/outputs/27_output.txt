@@ -1,0 +1,11 @@
+Experiment 27: Find a pair whose sum equals a given number
+
+Sample Input:
+5
+2 7 11 15 3
+9
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Enter target sum: Pairs with sum 9:
+(2, 7)

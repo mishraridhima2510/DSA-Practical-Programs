@@ -1,0 +1,9 @@
+Experiment 15: Remove duplicate elements from an array
+
+Sample Input:
+6
+1 2 2 3 1 4
+
+Sample Output:
+Enter number of elements: Enter 6 integers:
+Array after removing duplicates: 1 2 3 4 

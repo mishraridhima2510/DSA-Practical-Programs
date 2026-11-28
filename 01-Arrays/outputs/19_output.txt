@@ -1,0 +1,12 @@
+Experiment 19: Merge two arrays into a third array
+
+Sample Input:
+3
+1 2 3
+2
+4 5
+
+Sample Output:
+Enter size of first array: Enter size of second array: Enter first array:
+Enter second array:
+Merged array: 2 3 2 4 

@@ -1,0 +1,13 @@
+Experiment 22: Find union and intersection of two arrays
+
+Sample Input:
+4
+1 2 3 4
+4
+3 4 5 6
+
+Sample Output:
+Enter size of first array: Enter size of second array: Enter first array:
+Enter second array:
+Union: 2 3 4 
+Intersection: 3 

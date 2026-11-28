@@ -1,0 +1,10 @@
+Experiment 28: Find maximum and minimum difference between two elements
+
+Sample Input:
+4
+1 8 3 6
+
+Sample Output:
+Enter number of elements: Enter 4 integers:
+Maximum absolute difference = 7
+Minimum absolute difference = 2

@@ -1,0 +1,11 @@
+Experiment 05: Count positive, negative, and zero elements
+
+Sample Input:
+6
+-3 0 5 -1 0 8
+
+Sample Output:
+Enter number of elements: Enter 6 integers:
+Positive = 2
+Negative = 2
+Zero = 2

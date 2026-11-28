@@ -1,0 +1,9 @@
+Experiment 13: Find the second smallest distinct element
+
+Sample Input:
+5
+10 20 30 40 50
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Second smallest element = 20

@@ -1,0 +1,9 @@
+Experiment 24: Rotate an array to the left by one position
+
+Sample Input:
+5
+1 2 3 4 5
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Array after left rotation: 2 3 4 5 1 

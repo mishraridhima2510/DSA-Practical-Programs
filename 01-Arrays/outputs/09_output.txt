@@ -1,0 +1,10 @@
+Experiment 09: Binary Search
+
+Sample Input:
+5
+10 20 30 40 50
+30
+
+Sample Output:
+Enter number of elements: Enter 5 elements in ascending order:
+Enter element to search: 30 found at position 3.

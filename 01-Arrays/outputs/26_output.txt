@@ -1,0 +1,9 @@
+Experiment 26: Find the missing number from 1 to n
+
+Sample Input:
+5
+1 2 4 5
+
+Sample Output:
+Enter n (numbers are from 1 to n): Enter 4 numbers (one number is missing):
+Missing number = 3

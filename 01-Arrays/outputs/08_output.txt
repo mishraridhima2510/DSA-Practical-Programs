@@ -1,0 +1,10 @@
+Experiment 08: Linear Search
+
+Sample Input:
+5
+10 20 30 40 50
+30
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Enter element to search: 30 found at position 3.

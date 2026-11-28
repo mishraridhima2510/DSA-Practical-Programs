@@ -1,0 +1,35 @@
+#include <stdio.h>
+ 
+int main(void) {
+    int a[100], n, i, position;
+ 
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+ 
+    if (n <= 0 || n > 100) {
+        printf("Invalid array size.\n");
+        return 1;
+    }
+ 
+    printf("Enter %d integers:\n", n);
+    for (i = 0; i < n; i++) scanf("%d", &a[i]);
+ 
+    printf("Enter position to delete (1 to %d): ", n);
+    scanf("%d", &position);
+ 
+    if (position < 1 || position > n) {
+        printf("Invalid position.\n");
+        return 1;
+    }
+ 
+    for (i = position - 1; i < n - 1; i++) {
+        a[i] = a[i + 1];
+    }
+    n--;
+ 
+    printf("Array after deletion: ");
+    for (i = 0; i < n; i++) printf("%d ", a[i]);
+    printf("\n");
+ 
+    return 0;
+}

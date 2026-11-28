@@ -1,0 +1,10 @@
+Experiment 25: Rotate an array to the right by k positions
+
+Sample Input:
+5
+1 2 3 4 5
+2
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Enter number of right rotations: Array after right rotation: 4 5 1 2 3 

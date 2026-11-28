@@ -1,0 +1,11 @@
+Experiment 17: Insert an element at a specified position
+
+Sample Input:
+4
+10 20 30 40
+25
+3
+
+Sample Output:
+Enter number of elements: Enter 4 integers:
+Enter value to insert: Enter position (1 to 5): Array after insertion: 10 20 25 30 40 

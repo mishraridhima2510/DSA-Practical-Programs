@@ -1,0 +1,9 @@
+Experiment 06: Reverse an array without using a second array
+
+Sample Input:
+5
+1 2 3 4 5
+
+Sample Output:
+Enter number of elements: Enter 5 integers:
+Reversed array: 5 4 3 2 1 

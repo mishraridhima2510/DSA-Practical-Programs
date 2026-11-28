@@ -1,0 +1,60 @@
+Experiment 30: Menu-driven array operations: insertion, deletion, searching, sorting, and display
+
+Sample Input:
+4
+10 20 30 40
+1
+25
+3
+20
+4
+5
+6
+
+Sample Output:
+Enter initial number of elements (0 to 100): Enter 4 elements:
+
+--- ARRAY MENU ---
+1. Insert an element
+2. Delete an element
+3. Search an element
+4. Sort in ascending order
+5. Display array
+6. Exit
+Enter your choice: Enter value to insert: Enter position (1 to 5): Element inserted.
+
+--- ARRAY MENU ---
+1. Insert an element
+2. Delete an element
+3. Search an element
+4. Sort in ascending order
+5. Display array
+6. Exit
+Enter your choice: Invalid choice. Try again.
+
+--- ARRAY MENU ---
+1. Insert an element
+2. Delete an element
+3. Search an element
+4. Sort in ascending order
+5. Display array
+6. Exit
+Enter your choice: Array sorted in ascending order.
+
+--- ARRAY MENU ---
+1. Insert an element
+2. Delete an element
+3. Search an element
+4. Sort in ascending order
+5. Display array
+6. Exit
+Enter your choice: Array: 10 20 25 30 40 
+
+--- ARRAY MENU ---
+1. Insert an element
+2. Delete an element
+3. Search an element
+4. Sort in ascending order
+5. Display array
+6. Exit
+Enter your choice: Exiting program.
